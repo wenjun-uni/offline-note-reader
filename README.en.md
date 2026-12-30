@@ -2,7 +2,7 @@
 
 ![Offline Note Reader](showcase/cover.svg)
 
-[简体中文](README.md) · [Architecture & roadmap · 中文](DEVELOPMENT.md) · [Checks](https://github.com/wenjun-uni/offline-note-reader/actions/workflows/checks.yml) · **[Try it online](https://wenjun-uni.github.io/wenjun-uni/demo/offline-note-reader/)** · [Releases](https://github.com/wenjun-uni/offline-note-reader/releases)
+[简体中文](README.md) · [Architecture & roadmap · 中文](DEVELOPMENT.md) · [Checks](https://github.com/wenjun-uni/offline-note-reader/actions/workflows/checks.yml) · **[Try it online](https://wenjun-uni-projects.wenjunzeng.chatgpt.site/demo/offline-note-reader/)** · [Releases](https://github.com/wenjun-uni/offline-note-reader/releases)
 
 Generate a searchable static notebook from grouped JSON articles. Four original sample notes make it possible to try the reader immediately.
 

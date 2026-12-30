@@ -2,7 +2,7 @@
 
 ![Offline Note Reader](showcase/cover.svg)
 
-[English](README.en.md) · [架构、开发与路线图](DEVELOPMENT.md) · [自动测试](https://github.com/wenjun-uni/offline-note-reader/actions/workflows/checks.yml) · **[在线演示](https://wenjun-uni.github.io/wenjun-uni/demo/offline-note-reader/)** · [发布版本](https://github.com/wenjun-uni/offline-note-reader/releases)
+[English](README.en.md) · [架构、开发与路线图](DEVELOPMENT.md) · [自动测试](https://github.com/wenjun-uni/offline-note-reader/actions/workflows/checks.yml) · **[在线演示](https://wenjun-uni-projects.wenjunzeng.chatgpt.site/demo/offline-note-reader/)** · [发布版本](https://github.com/wenjun-uni/offline-note-reader/releases)
 
 把一组笔记生成可搜索的静态阅读页。原知识库工作台里的阅读、目录导航和多关键词检索逻辑都保留在本地。四篇演示短文专门为公开版编写。
 
