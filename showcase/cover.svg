@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="242" viewBox="0 0 1200 242" role="img" aria-label="Offline Note Reader">
+<rect width="1200" height="242" rx="12" fill="#382528"/>
+<defs><pattern id="grid" width="24" height="24" patternUnits="userSpaceOnUse"><circle r="1.2" cx="3" cy="3" fill="#f8c7b8" opacity=".25"/></pattern></defs>
+<rect x="654" y="2" width="540" height="234" fill="url(#grid)"/>
+<g font-family="ui-monospace, monospace" font-size="18" letter-spacing="2" fill="#f8c7b8">
+<text x="56" y="57">CREATIVE TOOLS &amp; LEARNING</text>
+<text x="56" y="198" letter-spacing="1" fill="#ff916a">PYTHON   /   JAVASCRIPT   /   OFFLINE-FIRST</text>
+</g><text x="52" y="141" font-family="Helvetica, Arial, sans-serif" font-size="56" letter-spacing="-2" font-weight="700" fill="#fafcfc">Offline Note Reader</text>
+<g transform="translate(980 121)" fill="none"><path d="M-102 48l102 -44l102 44l-102 44Z" fill="#382528" stroke="#f8c7b8" stroke-width="2"/><path d="M-102 24l102 -44l102 44l-102 44Z" fill="#382528" stroke="#f8c7b8" stroke-width="2"/><path d="M-102 0l102 -44l102 44l-102 44Z" fill="#382528" stroke="#f8c7b8" stroke-width="2"/><path d="M-102 -24l102 -44l102 44l-102 44Z" fill="#382528" stroke="#f8c7b8" stroke-width="2"/><path d="M-102 -48l102 -44l102 44l-102 44Z" fill="#382528" stroke="#ff916a" stroke-width="2"/><path d="M-88 -54L14 -10" stroke="#ff916a" stroke-width="1"/><path d="M-74 -60L28 -16" stroke="#ff916a" stroke-width="1"/><path d="M-60 -66L42 -22" stroke="#ff916a" stroke-width="1"/><path d="M-46 -72L56 -28" stroke="#ff916a" stroke-width="1"/><path d="M-32 -78L70 -34" stroke="#ff916a" stroke-width="1"/><path d="M-18 -84L84 -40" stroke="#ff916a" stroke-width="1"/></g></svg>
